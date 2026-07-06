@@ -1,1 +1,1 @@
-Config: Use SQLite Database
+Config: Database
